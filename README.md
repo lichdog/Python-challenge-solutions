@@ -1,6 +1,6 @@
 # Python Challenge solutions
 
-Solutions to [The Python Challenge](http://www.pythonchallenge.com/) levels 0-32,
+Solutions to [The Python Challenge](http://www.pythonchallenge.com/) levels 0-33 (33 is the bonus level),
 one self-contained script per level. Each script fetches what it needs from the
 site, derives the answer, and prints it plus the next level's URL.
 
@@ -53,6 +53,7 @@ be polite to the site and don't parallelise them.
 | 30 | relax you are on 30 | grandpa | csv floats: image + hidden digit message |
 | 31 | UFOs? | arecibo | regenerate Mandelbrot window, diff with gif |
 | 32 | etch-a-sketch | up | nonogram solver (warmup.txt, then up.txt) |
+| 33 | 33 bottles of beer on the wall | gremlins | beer2.png: strip brightest grey, reshape square, boxed letters |
 
 \* Level 21 was not executed in the environment where this repo was built:
 the downloaded `package.pack` failed an execution-risk check there and was
@@ -60,8 +61,8 @@ not unpacked. The script implements the standard derivation and the next
 page (`copper.html`, level 22) was verified live. Run it locally to see the
 log drawing.
 
-There is also a bonus level 33 (`beer.html`, "33 bottles of beer on the
-wall") after level 32; it is not included here.
+Level 33 is the bonus level after 32 (`beer.html`); its answer,
+`gremlins.html`, is the "Temporary End" page.
 
 Credentials along the way: huge/file (levels 8-17), butter/fly (18-27),
 repeat/switch (28-30), kohsamui/thailand (31-32).

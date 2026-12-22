@@ -9,4 +9,5 @@
 - Level 17: bz2 cookie message and Leopold phone call verified; the
   "flowers are on their way" cookie did not produce the balloons hint
   text in this environment, but balloons.html (level 18) loads fine.
-- Bonus level 33 (beer.html) exists after 32; not included.
+- Bonus level 33 (beer.html): solved and verified; boxed letters in
+  beer2.png spell gremlins, and gremlins.html loads ("Temporary End").

@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+level*.png
+level*.jpg
+level*.gif
+level*.wav
+package.pack
